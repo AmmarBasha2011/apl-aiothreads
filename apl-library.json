@@ -1,0 +1,20 @@
+{
+  "name": "aiothreads",
+  "package": "aiothreads",
+  "version": "1.0.0",
+  "title": "مكتبة aiothreads — مكتبة aiothreads للغة APL للغة APL",
+  "description": "مكتبة aiothreads للغة APL. كلمات عربية للغة APL تلف حزمة aiothreads.",
+  "entry": "aiothreads_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiothreads"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiothreads"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiothreads"
+}
