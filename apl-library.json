@@ -3,7 +3,7 @@
  "package": "aiothreads",
  "version": "1.0.0",
  "title": "مكتبة aiothreads للغة APL",
- "description": "مكتبة aiothreads للغة APL. كلمات عربية للغة APL تلف حزمة aiothreads.",
+ "description": "ربط العالم غير المتزامن بالخيوط بأسماء عربية: تشغيل الدوال في خيوط وإدارة استثناءاتها.",
  "entry": "aiothreads_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
